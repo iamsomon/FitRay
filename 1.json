@@ -1,0 +1,1913 @@
+{
+"course_id": "fitray_neon_ladder_10d_001",
+"course_title_ru": "Неоновая лестница: Кор и осанка за 10 дней",
+"course_title_en": "Neon Ladder: Core & Posture in 10 Days",
+"theme": "Neon Ladder — постепенная «лестница» контроля корпуса и осанки: от мягкой стабилизации к уверенной силе и выносливости без перегруза",
+"difficulty": "medium",
+"total_days": 10,
+"estimated_minutes_per_day": 15,
+"equipment": ["mat", "resistance_band"],
+"tags": ["core", "posture", "low_impact", "mobility", "stability", "back_friendly"],
+"description_ru": "Курс для тех, кто хочет крепкий кор, ровнее осанку и меньше «разваливаться» в течение дня. Каждые сутки — новый шаг: больше контроля, чуть выше нагрузка, аккуратнее техника. Минимум прыжков, максимум качества.",
+"description_en": "A course for a stronger core, better posture, and more “all-day stability.” Each day adds a clear step: tighter control, a touch more load, smarter technique. Low impact, high quality.",
+"days": [
+{
+"day_index": 1,
+"title_ru": "Ступень 1: Включить центр",
+"title_en": "Step 1: Switch On Your Core",
+"focus_ru": "Базовая стабилизация: нейтральный таз, дыхание, контроль ребер",
+"focus_en": "Foundation stability: neutral pelvis, breathing, rib control",
+"unlock_hint_ru": "Держи поясницу «длинной» и мягко подтяни низ живота на выдохе.",
+"unlock_hint_en": "Keep your lower back long and gently draw the lower abs in on the exhale.",
+"warmup": [
+{
+"exercise_id": "d1_wu_01_cat_cow",
+"name_ru": "Кошка-корова",
+"name_en": "Cat-Cow",
+"duration_sec": 40,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["back", "hip_flexors"],
+"intensity": 1,
+"voice_tip_ru": "Вдох — прогиб, выдох — округление. Двигайся по одному позвонку.",
+"voice_tip_en": "Inhale to arch, exhale to round. Move one vertebra at a time.",
+"safety_ru": "Не запрокидывай шею и не дави в поясницу — амплитуда комфортная.",
+"safety_en": "Avoid neck crunching or pushing into the low back—keep the range comfortable.",
+"visual_effect": "none"
+},
+{
+"exercise_id": "d1_wu_02_shoulder_rolls",
+"name_ru": "Круги плечами назад",
+"name_en": "Backward Shoulder Rolls",
+"reps": 12,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["shoulders"],
+"muscles_secondary": ["upper_back"],
+"intensity": 1,
+"voice_tip_ru": "Плечи вверх-назад-вниз, грудная клетка спокойна.",
+"voice_tip_en": "Up-back-down. Keep your ribcage quiet.",
+"safety_ru": "Делай круги медленно, без рывков и боли в плечах.",
+"safety_en": "Go slow—no jerking or shoulder pain.",
+"visual_effect": "pulse"
+}
+],
+"workout": [
+{
+"exercise_id": "d1_wo_01_dead_bug",
+"name_ru": "Мёртвый жук",
+"name_en": "Dead Bug",
+"reps": 8,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["hip_flexors"],
+"intensity": 2,
+"voice_tip_ru": "Выдох — опускай противоположные руку и ногу, ребра «внутрь».",
+"voice_tip_en": "Exhale as you lower the opposite arm and leg—ribs stay down.",
+"safety_ru": "Если поясница отрывается, сократи амплитуду или согни колено сильнее.",
+"safety_en": "If your low back lifts, reduce range or bend the knee more.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d1_wo_02_glute_bridge",
+"name_ru": "Ягодичный мост",
+"name_en": "Glute Bridge",
+"reps": 10,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["hamstrings", "core"],
+"intensity": 2,
+"voice_tip_ru": "Толкай пол пятками и зафиксируй верх на секунду без прогиба в пояснице.",
+"voice_tip_en": "Drive through heels and pause at the top without arching the low back.",
+"safety_ru": "Не запрокидывай голову, держи ребра собранными.",
+"safety_en": "Keep the neck relaxed and ribs stacked.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d1_wo_03_side_plank_knees",
+"name_ru": "Боковая планка с колен",
+"name_en": "Side Plank (Knees Down)",
+"duration_sec": 25,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "neon_human",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "glutes"],
+"intensity": 2,
+"voice_tip_ru": "Локоть под плечом, таз вперед, макушка тянется в одну линию.",
+"voice_tip_en": "Elbow under shoulder, hips forward, head-to-knees in one line.",
+"safety_ru": "Если плечо «проваливается», сократи время и оттолкнись полом сильнее.",
+"safety_en": "If the shoulder sinks, shorten the hold and press the floor away.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d1_wo_04_wall_slide",
+"name_ru": "Скользящие руки по стене",
+"name_en": "Wall Slides",
+"reps": 10,
+"sets": 1,
+"rest_sec": 15,
+"animation": {
+"model_type": "skeleton",
+"camera": "front",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["shoulders", "core"],
+"intensity": 2,
+"voice_tip_ru": "Прижми ребра, веди локти вниз-вверх без потери контакта со стеной.",
+"voice_tip_en": "Keep ribs down and slide elbows up/down without losing wall contact.",
+"safety_ru": "Не поднимай плечи к ушам; если трудно — уменьшай высоту.",
+"safety_en": "Don’t shrug; reduce range if needed.",
+"visual_effect": "none"
+},
+{
+"exercise_id": "d1_wo_05_bird_dog",
+"name_ru": "Птица-собака",
+"name_en": "Bird Dog",
+"reps": 6,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["glutes", "shoulders"],
+"intensity": 2,
+"voice_tip_ru": "Тяни пятку назад, ладонь вперед. Таз не качается.",
+"voice_tip_en": "Reach heel back and hand forward. Keep hips level.",
+"safety_ru": "Если запястья устают — опустись на предплечья или делай паузы.",
+"safety_en": "If wrists fatigue, drop to forearms or take micro-breaks.",
+"visual_effect": "trail"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d1_cd_01_child_pose",
+"name_ru": "Поза ребёнка",
+"name_en": "Child’s Pose",
+"duration_sec": 40,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["hip_flexors"],
+"intensity": 1,
+"voice_tip_ru": "Дыши в бока и спину, лоб мягко к полу или на кулак.",
+"voice_tip_en": "Breathe into your sides and back—forehead to floor or fist.",
+"safety_ru": "Если колени чувствительны — положи валик под бедра.",
+"safety_en": "If knees are sensitive, place a cushion under thighs.",
+"visual_effect": "none"
+},
+{
+"exercise_id": "d1_cd_02_chest_opener",
+"name_ru": "Раскрытие груди у стены",
+"name_en": "Wall Chest Opener",
+"duration_sec": 30,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["chest"],
+"muscles_secondary": ["shoulders"],
+"intensity": 1,
+"voice_tip_ru": "Ладонь на стену, разверни корпус от руки до мягкого натяжения.",
+"voice_tip_en": "Hand on wall, rotate away until you feel a gentle stretch.",
+"safety_ru": "Не тянем через боль в плечевом суставе — только комфорт.",
+"safety_en": "No sharp shoulder pain—keep it comfortable.",
+"visual_effect": "glow"
+}
+]
+},
+{
+"day_index": 2,
+"title_ru": "Ступень 2: Рёбра вниз",
+"title_en": "Step 2: Ribs Down",
+"focus_ru": "Контроль корпуса в движении, антипрогиб, стабилизация плеч",
+"focus_en": "Core control in motion, anti-arching, shoulder stability",
+"unlock_hint_ru": "Каждое усилие начинай с мягкого выдоха — так кор включается быстрее.",
+"unlock_hint_en": "Start each effort with a gentle exhale—core engagement comes faster.",
+"warmup": [
+{
+"exercise_id": "d2_wu_01_pelvic_tilt",
+"name_ru": "Наклоны таза лёжа",
+"name_en": "Supine Pelvic Tilts",
+"reps": 12,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "skeleton",
+"camera": "side",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["glutes"],
+"intensity": 1,
+"voice_tip_ru": "Приклей поясницу к полу на выдохе и отпусти на вдохе.",
+"voice_tip_en": "Exhale to gently press the low back down; inhale to release.",
+"safety_ru": "Движение маленькое, без боли в пояснице.",
+"safety_en": "Small range—no low-back pain.",
+"visual_effect": "none"
+},
+{
+"exercise_id": "d2_wu_02_arm_circles",
+"name_ru": "Круги прямыми руками",
+"name_en": "Straight-Arm Circles",
+"duration_sec": 35,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["shoulders"],
+"muscles_secondary": ["upper_back"],
+"intensity": 1,
+"voice_tip_ru": "Руки длинные, шея свободна, круги небольшие но точные.",
+"voice_tip_en": "Long arms, relaxed neck, small but precise circles.",
+"safety_ru": "Если щелкает или болит — уменьши амплитуду.",
+"safety_en": "If you feel clicking or pain, reduce the range.",
+"visual_effect": "trail"
+}
+],
+"workout": [
+{
+"exercise_id": "d2_wo_01_forearm_plank",
+"name_ru": "Планка на предплечьях",
+"name_en": "Forearm Plank",
+"duration_sec": 25,
+"sets": 3,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "glutes"],
+"intensity": 3,
+"voice_tip_ru": "Локти под плечами, пятки назад, ребра вниз, взгляд в пол.",
+"voice_tip_en": "Elbows under shoulders, heels back, ribs down, gaze to the floor.",
+"safety_ru": "Если поясница прогибается — опусти колени и держи форму.",
+"safety_en": "If your low back arches, drop knees and keep clean form.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d2_wo_02_glute_bridge_hold",
+"name_ru": "Ягодичный мост с удержанием",
+"name_en": "Glute Bridge Hold",
+"duration_sec": 30,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["hamstrings", "core"],
+"intensity": 3,
+"voice_tip_ru": "Сожми ягодицы, колени над стопами, не перегибай поясницу.",
+"voice_tip_en": "Squeeze glutes, knees over feet, don’t over-arch the low back.",
+"safety_ru": "Если чувствуется поясница, опусти таз чуть ниже и собери ребра.",
+"safety_en": "If you feel it in the low back, lower the hips a bit and stack ribs.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d2_wo_03_band_pull_apart",
+"name_ru": "Разведение резинки перед собой",
+"name_en": "Band Pull-Aparts",
+"reps": 12,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["shoulders"],
+"intensity": 2,
+"voice_tip_ru": "Тяни резинку в стороны, лопатки вниз-назад, шея длинная.",
+"voice_tip_en": "Pull the band apart, shoulder blades down and back, long neck.",
+"safety_ru": "Не прогибайся и не закидывай подбородок.",
+"safety_en": "Avoid arching and chin jutting.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d2_wo_04_dead_bug_reach",
+"name_ru": "Мёртвый жук с дотягиванием",
+"name_en": "Dead Bug with Reach",
+"reps": 8,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["hip_flexors", "shoulders"],
+"intensity": 3,
+"voice_tip_ru": "Дотянись рукой чуть дальше, но не теряй поясницу на полу.",
+"voice_tip_en": "Reach a bit farther with the arm—low back stays grounded.",
+"safety_ru": "Если сложно — делай только ноги или только руки.",
+"safety_en": "If it’s too hard, do legs-only or arms-only.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d2_wo_05_side_plank_knees_reps",
+"name_ru": "Боковая планка с колен: подъём таза",
+"name_en": "Knee Side Plank: Hip Lifts",
+"reps": 8,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["glutes", "shoulders"],
+"intensity": 3,
+"voice_tip_ru": "Опускай и поднимай таз как лифт — без разворота корпуса.",
+"voice_tip_en": "Lower and lift hips like an elevator—no torso rotation.",
+"safety_ru": "Плечо не уходит к уху, локоть строго под плечом.",
+"safety_en": "Don’t shrug—elbow stays under shoulder.",
+"visual_effect": "trail"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d2_cd_01_thread_needle",
+"name_ru": "Нить в иголку",
+"name_en": "Thread the Needle",
+"duration_sec": 35,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "angle",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["shoulders", "core"],
+"intensity": 1,
+"voice_tip_ru": "Скользи плечом к полу и дыши спокойно в спину.",
+"voice_tip_en": "Glide the shoulder toward the floor and breathe into the back.",
+"safety_ru": "Не дави рукой — поворот мягкий.",
+"safety_en": "No pushing—keep the twist gentle.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 3,
+"title_ru": "Ступень 3: Ноги как фундамент",
+"title_en": "Step 3: Legs as Your Base",
+"focus_ru": "Стабильность коленей и таза, кор поддерживает приседание",
+"focus_en": "Knee/hip stability; core supports your squat pattern",
+"unlock_hint_ru": "Колени следуют за носками, стопа — «треножник»: пятка, большой и мизинец.",
+"unlock_hint_en": "Knees track over toes; foot tripod: heel, big toe, little toe.",
+"warmup": [
+{
+"exercise_id": "d3_wu_01_ankle_rocks",
+"name_ru": "Перекаты голеностопа у стены",
+"name_en": "Wall Ankle Rocks",
+"reps": 10,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["calves"],
+"muscles_secondary": ["ankles"],
+"intensity": 1,
+"voice_tip_ru": "Колено к стене без отрыва пятки. Дыши ровно.",
+"voice_tip_en": "Knee to the wall without lifting the heel. Breathe steady.",
+"safety_ru": "Не дави через боль в ахилле — уменьши дистанцию.",
+"safety_en": "No sharp Achilles pain—reduce distance.",
+"visual_effect": "none"
+},
+{
+"exercise_id": "d3_wu_02_hip_hinge_drill",
+"name_ru": "Отработка наклона таза (хип-хиндж)",
+"name_en": "Hip Hinge Drill",
+"reps": 8,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "skeleton",
+"camera": "side",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["hamstrings"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 1,
+"voice_tip_ru": "Таз назад, спина нейтральна, ребра собраны.",
+"voice_tip_en": "Hips back, neutral spine, ribs stacked.",
+"safety_ru": "Не округляй поясницу; амплитуда до ощущения натяжения задней поверхности.",
+"safety_en": "Don’t round the low back; stop at a gentle hamstring stretch.",
+"visual_effect": "pulse"
+}
+],
+"workout": [
+{
+"exercise_id": "d3_wo_01_box_squat",
+"name_ru": "Присед к опоре (стул/край дивана)",
+"name_en": "Box Squat (to Chair)",
+"reps": 10,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["quads"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 3,
+"voice_tip_ru": "Сядь мягко и встань, сохраняя колени над носками.",
+"voice_tip_en": "Sit softly and stand up with knees tracking over toes.",
+"safety_ru": "Не плюхайся на стул и не своди колени внутрь.",
+"safety_en": "Don’t drop onto the chair or let knees cave in.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d3_wo_02_split_squat_iso",
+"name_ru": "Статический выпад (удержание)",
+"name_en": "Split Squat Hold",
+"duration_sec": 25,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "muscle_map",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["quads", "calves", "core"],
+"intensity": 3,
+"voice_tip_ru": "Таз ровный, корпус высокий, задняя пятка тянется назад.",
+"voice_tip_en": "Level hips, tall torso, back heel reaching back.",
+"safety_ru": "Колено передней ноги не уходит резко вперед; стойка комфортная.",
+"safety_en": "Front knee stays controlled; choose a comfortable stance.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d3_wo_03_band_row",
+"name_ru": "Тяга резинки к поясу",
+"name_en": "Band Row",
+"reps": 12,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["biceps", "upper_back"],
+"intensity": 3,
+"voice_tip_ru": "Тяни локтями назад, лопатки к карманам.",
+"voice_tip_en": "Pull elbows back, shoulder blades toward back pockets.",
+"safety_ru": "Не задирай плечи и не прогибайся в пояснице.",
+"safety_en": "Don’t shrug or over-arch the low back.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d3_wo_04_hollow_tuck_hold",
+"name_ru": "Полухоллоу: удержание с согнутыми коленями",
+"name_en": "Tuck Hollow Hold",
+"duration_sec": 20,
+"sets": 3,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["hip_flexors"],
+"intensity": 3,
+"voice_tip_ru": "Ребра вниз, поясница в пол, колени над тазом.",
+"voice_tip_en": "Ribs down, low back grounded, knees over hips.",
+"safety_ru": "Если поясница отрывается — подними колени ближе и сократи время.",
+"safety_en": "If your low back lifts, bring knees closer and shorten the hold.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d3_wo_05_standing_wall_press",
+"name_ru": "Давление ладонями в стену (антипрогиб)",
+"name_en": "Wall Press (Anti-Arch)",
+"duration_sec": 25,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "chest"],
+"intensity": 2,
+"voice_tip_ru": "Надави в стену, почувствуй кор, ребра и таз в нейтрали.",
+"voice_tip_en": "Press into the wall—feel core bracing with ribs and pelvis neutral.",
+"safety_ru": "Не зажимай шею и не поднимай плечи к ушам.",
+"safety_en": "Avoid neck tension and shrugging.",
+"visual_effect": "pulse"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d3_cd_01_quads_stretch",
+"name_ru": "Растяжка квадрицепса стоя",
+"name_en": "Standing Quad Stretch",
+"duration_sec": 30,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["quads"],
+"muscles_secondary": ["hip_flexors"],
+"intensity": 1,
+"voice_tip_ru": "Колени рядом, таз слегка подкрути, держись за опору при необходимости.",
+"voice_tip_en": "Keep knees close, tuck pelvis slightly, hold support if needed.",
+"safety_ru": "Не тянем колено в боль; баланс важнее глубины.",
+"safety_en": "No knee pain—balance matters more than depth.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 4,
+"title_ru": "Ступень 4: Диагонали силы",
+"title_en": "Step 4: Power Diagonals",
+"focus_ru": "Антивращение: кор держит диагональные нагрузки",
+"focus_en": "Anti-rotation: core resists diagonal forces",
+"unlock_hint_ru": "Представь, что твой корпус — фонарь: светит прямо, не «крутится».",
+"unlock_hint_en": "Imagine your torso as a flashlight—beam stays forward, no twisting.",
+"warmup": [
+{
+"exercise_id": "d4_wu_01_open_book",
+"name_ru": "Открытая книга",
+"name_en": "Open Book Stretch",
+"reps": 6,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["chest", "core"],
+"intensity": 1,
+"voice_tip_ru": "Вдох — раскрывай грудь, выдох — удержи ребра под контролем.",
+"voice_tip_en": "Inhale to open the chest; exhale to keep ribs controlled.",
+"safety_ru": "Поворот мягкий, таз не перекатывай назад.",
+"safety_en": "Gentle twist—don’t roll hips backward.",
+"visual_effect": "none"
+},
+{
+"exercise_id": "d4_wu_02_band_pallof_prep",
+"name_ru": "Подготовка к Пэллоф-прессу (резинка)",
+"name_en": "Pallof Prep (Band)",
+"duration_sec": 30,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders"],
+"intensity": 2,
+"voice_tip_ru": "Найди натяжение резинки и стой устойчиво: стопы в пол.",
+"voice_tip_en": "Find band tension and stand solid—feet rooted.",
+"safety_ru": "Резинка закреплена надежно; движение без рывков.",
+"safety_en": "Anchor the band securely; no jerking.",
+"visual_effect": "pulse"
+}
+],
+"workout": [
+{
+"exercise_id": "d4_wo_01_pallof_press",
+"name_ru": "Пэллоф-пресс",
+"name_en": "Pallof Press",
+"reps": 10,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "muscle_map",
+"camera": "front",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "glutes"],
+"intensity": 3,
+"voice_tip_ru": "Выжми руки вперед и замри на секунду — корпус не поворачивается.",
+"voice_tip_en": "Press arms forward and pause—torso stays square.",
+"safety_ru": "Не задерживай дыхание; выдох на выжимании.",
+"safety_en": "Don’t hold your breath—exhale as you press.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d4_wo_02_half_kneeling_pallof",
+"name_ru": "Пэллоф в полуприседе на колене",
+"name_en": "Half-Kneeling Pallof Press",
+"reps": 8,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "neon_human",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["glutes", "hip_flexors", "shoulders"],
+"intensity": 3,
+"voice_tip_ru": "Таз ровный, ягодица передней ноги активна, ребра вниз.",
+"voice_tip_en": "Level hips, front glute active, ribs down.",
+"safety_ru": "Если колено чувствительно — положи мягкую подкладку.",
+"safety_en": "If the knee is sensitive, add padding.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d4_wo_03_stand_hinge_row",
+"name_ru": "Тяга в наклоне с резинкой",
+"name_en": "Hinge Row with Band",
+"reps": 12,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["hamstrings", "glutes", "biceps"],
+"intensity": 3,
+"voice_tip_ru": "Наклон держи, тяни локти назад, шея длинная.",
+"voice_tip_en": "Hold the hinge, pull elbows back, keep a long neck.",
+"safety_ru": "Спина нейтральна; если тянет поясницу — подними корпус выше.",
+"safety_en": "Neutral spine; if low back feels strained, hinge less.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d4_wo_04_march_bridge",
+"name_ru": "Мост с маршировкой",
+"name_en": "Marching Bridge",
+"reps": 10,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["core", "hamstrings"],
+"intensity": 4,
+"voice_tip_ru": "Таз не перекатывается, поднимай колено на пару сантиметров.",
+"voice_tip_en": "Keep hips level—lift knee just a few centimeters.",
+"safety_ru": "Если форма ломается — вернись к обычному мосту.",
+"safety_en": "If form breaks, switch back to a regular bridge.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d4_wo_05_front_plank_reach",
+"name_ru": "Планка: дотягивание ладонью",
+"name_en": "Plank Shoulder Reach",
+"reps": 6,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "neon_human",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "glutes"],
+"intensity": 4,
+"voice_tip_ru": "Дотронься плеча и поставь ладонь обратно без качания таза.",
+"voice_tip_en": "Tap shoulder and return the hand without hip sway.",
+"safety_ru": "Сократи рычаг: ноги шире или колени на пол при необходимости.",
+"safety_en": "Shorten the lever: wider stance or knees down if needed.",
+"visual_effect": "trail"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d4_cd_01_lat_stretch",
+"name_ru": "Растяжка широчайших у стены",
+"name_en": "Wall Lat Stretch",
+"duration_sec": 35,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["shoulders"],
+"intensity": 1,
+"voice_tip_ru": "Сядь тазом назад и почувствуй боковую линию корпуса.",
+"voice_tip_en": "Sit hips back and feel the side body stretch.",
+"safety_ru": "Без боли в плечах — уменьши угол и глубину.",
+"safety_en": "No shoulder pain—reduce angle and depth.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 5,
+"title_ru": "Ступень 5: Неоновый темп",
+"title_en": "Step 5: Neon Tempo",
+"focus_ru": "Время под нагрузкой: медленные эксцентрики, больше контроля",
+"focus_en": "Time under tension: slow eccentrics for better control",
+"unlock_hint_ru": "Считай вниз медленно: «три-два-один», вверх — уверенно, но без рывка.",
+"unlock_hint_en": "Count down slowly: “3-2-1,” then rise smoothly—no jerks.",
+"warmup": [
+{
+"exercise_id": "d5_wu_01_worlds_greatest",
+"name_ru": "Выпад с раскрытием (упрощённый)",
+"name_en": "Low Lunge with Reach (Easy)",
+"reps": 6,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["hip_flexors"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 2,
+"voice_tip_ru": "Длинная спина, дотянись рукой вверх и мягко вернись.",
+"voice_tip_en": "Long spine, reach up, then return smoothly.",
+"safety_ru": "Колено на мягкой опоре, если нужно; без боли в передней ноге.",
+"safety_en": "Pad the knee if needed; no sharp pain in the front leg.",
+"visual_effect": "none"
+}
+],
+"workout": [
+{
+"exercise_id": "d5_wo_01_tempo_squat",
+"name_ru": "Присед в темпе 3 секунды вниз",
+"name_en": "Tempo Squat (3s Down)",
+"reps": 10,
+"sets": 2,
+"rest_sec": 30,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["quads"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 4,
+"voice_tip_ru": "Медленно опускайся, остановись снизу, поднимись ровно.",
+"voice_tip_en": "Lower slowly, pause briefly, then stand tall.",
+"safety_ru": "Если колени дискомфортны — уменьши глубину и держи колени над носками.",
+"safety_en": "If knees feel off, reduce depth and keep knees tracking over toes.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d5_wo_02_tempo_pushup_incline",
+"name_ru": "Отжимания от опоры в темпе",
+"name_en": "Incline Tempo Push-Ups",
+"reps": 8,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "neon_human",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["chest"],
+"muscles_secondary": ["triceps", "shoulders", "core"],
+"intensity": 3,
+"voice_tip_ru": "Тело как доска, локти под углом около 45°, вниз медленно.",
+"voice_tip_en": "Body stays like a plank, elbows ~45°, lower slowly.",
+"safety_ru": "Если запястья чувствительны — опора выше или кулаки/ручки.",
+"safety_en": "If wrists are sensitive, raise the incline or use fists/handles.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d5_wo_03_tempo_band_row",
+"name_ru": "Тяга резинки с паузой",
+"name_en": "Band Row with Pause",
+"reps": 12,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "front",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["biceps", "upper_back"],
+"intensity": 3,
+"voice_tip_ru": "Пауза 1 секунду в конце тяги: лопатки собраны.",
+"voice_tip_en": "Pause for 1 second at the end—shoulder blades together.",
+"safety_ru": "Не запрокидывай подбородок и не раскачивай корпус.",
+"safety_en": "No chin jutting or torso swinging.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d5_wo_04_side_plank_full",
+"name_ru": "Боковая планка (полная)",
+"name_en": "Side Plank (Full)",
+"duration_sec": 20,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "neon_human",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "glutes"],
+"intensity": 4,
+"voice_tip_ru": "Стопы в линию или «ножницы». Таз высоко и вперед.",
+"voice_tip_en": "Feet stacked or staggered. Hips high and slightly forward.",
+"safety_ru": "Если тяжело — опусти нижнее колено и сохрани линию корпуса.",
+"safety_en": "If too hard, drop the bottom knee and keep alignment.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d5_wo_05_dead_bug_slow",
+"name_ru": "Мёртвый жук медленно",
+"name_en": "Slow Dead Bug",
+"reps": 6,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["hip_flexors"],
+"intensity": 3,
+"voice_tip_ru": "Делай каждое повторение как «фото»: замри внизу на мгновение.",
+"voice_tip_en": "Make each rep a “photo”—pause briefly at the bottom.",
+"safety_ru": "Не прогибай поясницу — лучше меньше амплитуда, чем потеря формы.",
+"safety_en": "Don’t arch the low back—smaller range beats losing form.",
+"visual_effect": "none"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d5_cd_01_hip_flexor_stretch",
+"name_ru": "Растяжка сгибателей бедра в выпадe",
+"name_en": "Hip Flexor Stretch (Lunge)",
+"duration_sec": 35,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["hip_flexors"],
+"muscles_secondary": ["quads"],
+"intensity": 1,
+"voice_tip_ru": "Подкрути таз и почувствуй переднюю линию бедра.",
+"voice_tip_en": "Tuck pelvis slightly and feel the front of the hip.",
+"safety_ru": "Колено на мягкой опоре; не дави поясницей вперед.",
+"safety_en": "Pad the knee; don’t dump into the low back.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 6,
+"title_ru": "Ступень 6: Плечи — как броня",
+"title_en": "Step 6: Shoulder Armor",
+"focus_ru": "Стабильные лопатки, сильный верх спины, кор удерживает форму",
+"focus_en": "Stable shoulder blades, strong upper back, core keeps alignment",
+"unlock_hint_ru": "Думай: «лопатки в карманы», а не «плечи к ушам».",
+"unlock_hint_en": "Think “shoulder blades into back pockets,” not “shoulders to ears.”",
+"warmup": [
+{
+"exercise_id": "d6_wu_01_scap_pushup",
+"name_ru": "Лопаточные отжимания у стены",
+"name_en": "Wall Scapular Push-Ups",
+"reps": 12,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "skeleton",
+"camera": "side",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["shoulders"],
+"intensity": 1,
+"voice_tip_ru": "Локти почти прямые: грудь к стене, затем оттолкнись лопатками.",
+"voice_tip_en": "Arms mostly straight: chest toward wall, then push away using shoulder blades.",
+"safety_ru": "Без боли в плечах — движение маленькое и управляемое.",
+"safety_en": "No shoulder pain—keep the movement small and controlled.",
+"visual_effect": "none"
+}
+],
+"workout": [
+{
+"exercise_id": "d6_wo_01_band_face_pull",
+"name_ru": "Фейс-пул с резинкой",
+"name_en": "Band Face Pull",
+"reps": 12,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["shoulders", "biceps"],
+"intensity": 3,
+"voice_tip_ru": "Тяни к лицу, локти в стороны, лопатки вниз-назад.",
+"voice_tip_en": "Pull toward your face, elbows out, shoulder blades down and back.",
+"safety_ru": "Не выгибайся в пояснице, стой устойчиво.",
+"safety_en": "Don’t arch the low back—stay grounded.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d6_wo_02_incline_pushup",
+"name_ru": "Отжимания от опоры",
+"name_en": "Incline Push-Ups",
+"reps": 10,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["chest"],
+"muscles_secondary": ["triceps", "shoulders", "core"],
+"intensity": 3,
+"voice_tip_ru": "Собери живот, держи линию тела, опускайся контролируемо.",
+"voice_tip_en": "Brace core, keep a straight line, lower with control.",
+"safety_ru": "Запястья под плечами; если дискомфорт — увеличь высоту опоры.",
+"safety_en": "Wrists under shoulders; increase incline if uncomfortable.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d6_wo_03_band_overhead_hold",
+"name_ru": "Удержание резинки над головой (стабилизация)",
+"name_en": "Overhead Band Hold (Stability)",
+"duration_sec": 25,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["shoulders"],
+"muscles_secondary": ["upper_back", "core"],
+"intensity": 3,
+"voice_tip_ru": "Руки вверх, ребра вниз, ягодицы слегка напряжены.",
+"voice_tip_en": "Arms up, ribs down, glutes lightly on.",
+"safety_ru": "Не прогибайся в пояснице; если плечам сложно — опусти руки чуть ниже.",
+"safety_en": "Avoid low-back arch; lower arms slightly if shoulders struggle.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d6_wo_04_dead_bug_press",
+"name_ru": "Мёртвый жук: давление ладонями в колени",
+"name_en": "Dead Bug: Hands-to-Knees Press",
+"duration_sec": 30,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["hip_flexors"],
+"intensity": 3,
+"voice_tip_ru": "Дави ладонями в колени, коленями — в ладони. Дыши.",
+"voice_tip_en": "Press hands into knees and knees into hands. Keep breathing.",
+"safety_ru": "Поясница прижата; если устаёт шея — расслабь плечи и подбородок.",
+"safety_en": "Low back grounded; relax neck and jaw if tension builds.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d6_wo_05_prone_y_t",
+"name_ru": "Лежа на животе: «Y-T» подъёмы",
+"name_en": "Prone Y-T Raises",
+"reps": 6,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "skeleton",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": false,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["shoulders"],
+"intensity": 2,
+"voice_tip_ru": "Лоб на полотенце, руки в «Y», затем в «T». Подъем небольшой.",
+"voice_tip_en": "Forehead on a towel. Lift in a small range—first “Y,” then “T.”",
+"safety_ru": "Не запрокидывай голову и не прогибайся в пояснице.",
+"safety_en": "Don’t crank the neck or arch the low back.",
+"visual_effect": "none"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d6_cd_01_upper_trap_release",
+"name_ru": "Мягкое растяжение шеи в сторону",
+"name_en": "Gentle Neck Side Stretch",
+"duration_sec": 25,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "front",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["neck"],
+"muscles_secondary": ["shoulders"],
+"intensity": 1,
+"voice_tip_ru": "Плечи вниз, ухо тянется к плечу без давления рукой.",
+"voice_tip_en": "Shoulders down, ear toward shoulder—no pulling.",
+"safety_ru": "Без резких движений и боли; это должно быть очень мягко.",
+"safety_en": "No sharp moves or pain—keep it very gentle.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 7,
+"title_ru": "Ступень 7: Световой круг",
+"title_en": "Step 7: Light Circuit",
+"focus_ru": "Короткий круг на выносливость без прыжков, кор держит темп",
+"focus_en": "A short endurance circuit with no jumping; core holds the pace",
+"unlock_hint_ru": "Лучше чуть медленнее, но без потери формы — качество = скорость.",
+"unlock_hint_en": "Go a bit slower if needed—quality is your real speed.",
+"warmup": [
+{
+"exercise_id": "d7_wu_01_march_in_place",
+"name_ru": "Марш на месте",
+"name_en": "March in Place",
+"duration_sec": 40,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "front",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "energetic"
+},
+"muscles_primary": ["hip_flexors"],
+"muscles_secondary": ["calves", "core"],
+"intensity": 2,
+"voice_tip_ru": "Поднимай колено до комфортной высоты, плечи расслаблены.",
+"voice_tip_en": "Lift knees to a comfortable height, shoulders relaxed.",
+"safety_ru": "Без боли в стопах — шаг мягкий, приземление тихое.",
+"safety_en": "No foot pain—soft steps and quiet landings.",
+"visual_effect": "trail"
+}
+],
+"workout": [
+{
+"exercise_id": "d7_wo_01_circuit_squat",
+"name_ru": "Присед (круг)",
+"name_en": "Squat (Circuit)",
+"duration_sec": 35,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "neon_human",
+"camera": "angle",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["quads"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 4,
+"voice_tip_ru": "Сохрани колени над носками и ровное дыхание.",
+"voice_tip_en": "Keep knees tracking over toes and breathe steadily.",
+"safety_ru": "Если техника «сыпется» — замедлись или сократи глубину.",
+"safety_en": "If form breaks, slow down or reduce depth.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d7_wo_02_circuit_band_row",
+"name_ru": "Тяга резинки (круг)",
+"name_en": "Band Row (Circuit)",
+"duration_sec": 35,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "muscle_map",
+"camera": "front",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["biceps", "upper_back"],
+"intensity": 4,
+"voice_tip_ru": "Локти назад, лопатки собраны, корпус устойчивый.",
+"voice_tip_en": "Elbows back, shoulder blades together, torso steady.",
+"safety_ru": "Не раскачивайся и не поднимай плечи.",
+"safety_en": "No swinging or shrugging.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d7_wo_03_circuit_incline_pushup",
+"name_ru": "Отжимания от опоры (круг)",
+"name_en": "Incline Push-Ups (Circuit)",
+"duration_sec": 30,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "neon_human",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["chest"],
+"muscles_secondary": ["triceps", "shoulders", "core"],
+"intensity": 4,
+"voice_tip_ru": "Выдох на подъёме, тело ровной линией.",
+"voice_tip_en": "Exhale as you push up—keep a straight line.",
+"safety_ru": "Если запястья устают — выше опора и меньше диапазон.",
+"safety_en": "If wrists fatigue, raise the incline and reduce range.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d7_wo_04_circuit_dead_bug",
+"name_ru": "Мёртвый жук (круг)",
+"name_en": "Dead Bug (Circuit)",
+"duration_sec": 35,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["hip_flexors"],
+"intensity": 3,
+"voice_tip_ru": "Дыши, держи ребра собранными, движение плавное.",
+"voice_tip_en": "Breathe, keep ribs stacked, move smoothly.",
+"safety_ru": "При потере контроля — сокращай амплитуду.",
+"safety_en": "If control slips, shorten the range.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d7_wo_05_circuit_glute_bridge",
+"name_ru": "Ягодичный мост (круг)",
+"name_en": "Glute Bridge (Circuit)",
+"duration_sec": 35,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["hamstrings", "core"],
+"intensity": 4,
+"voice_tip_ru": "Вверху — короткая пауза, колени стабильны.",
+"voice_tip_en": "Add a short pause at the top—keep knees steady.",
+"safety_ru": "Не перегибай поясницу — поднимайся ягодицами, не спиной.",
+"safety_en": "Don’t over-arch—lift with glutes, not the low back.",
+"visual_effect": "trail"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d7_cd_01_box_breathing",
+"name_ru": "Спокойное дыхание 4–4",
+"name_en": "Calm 4–4 Breathing",
+"duration_sec": 45,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": [],
+"intensity": 1,
+"voice_tip_ru": "Вдох на 4 счёта, выдох на 4. Плечи тяжёлые.",
+"voice_tip_en": "Inhale for 4 counts, exhale for 4. Let shoulders feel heavy.",
+"safety_ru": "Дыши комфортно, без головокружения; если нужно — сделай выдох длиннее.",
+"safety_en": "Keep it comfortable—no dizziness; extend the exhale if needed.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 8,
+"title_ru": "Ступень 8: Контроль одной ноги",
+"title_en": "Step 8: Single-Leg Control",
+"focus_ru": "Баланс и таз: односторонняя работа, кор стабилизирует",
+"focus_en": "Balance and hips: unilateral work with core stability",
+"unlock_hint_ru": "Сначала стойкость, потом глубина: найди опору в стопе.",
+"unlock_hint_en": "Stability first, depth second—find your foot support.",
+"warmup": [
+{
+"exercise_id": "d8_wu_01_single_leg_balance",
+"name_ru": "Баланс на одной ноге",
+"name_en": "Single-Leg Balance",
+"duration_sec": 30,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "front",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["calves"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 2,
+"voice_tip_ru": "Микросогни колено, таз ровный, взгляд на точку.",
+"voice_tip_en": "Soft knee, level hips, eyes on a fixed point.",
+"safety_ru": "Держись за стену, если нужно. Без боли в стопе или колене.",
+"safety_en": "Use a wall for support if needed. No foot or knee pain.",
+"visual_effect": "none"
+}
+],
+"workout": [
+{
+"exercise_id": "d8_wo_01_step_back_lunge",
+"name_ru": "Шаг назад в выпад",
+"name_en": "Step-Back Lunge",
+"reps": 8,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["quads", "core", "calves"],
+"intensity": 4,
+"voice_tip_ru": "Шаг назад, таз под контролем, толкай пол передней стопой.",
+"voice_tip_en": "Step back, control hips, drive through the front foot.",
+"safety_ru": "Колено передней ноги не «валится» внутрь; держи линию стопа-колено.",
+"safety_en": "Front knee doesn’t cave in—keep knee over the foot line.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d8_wo_02_single_leg_rdl_tap",
+"name_ru": "Румынская тяга на одной ноге с касанием пола",
+"name_en": "Single-Leg RDL with Floor Tap",
+"reps": 8,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["hamstrings"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 4,
+"voice_tip_ru": "Тянись макушкой вперед, пяткой назад, таз квадратный.",
+"voice_tip_en": "Reach head forward, heel back, keep hips square.",
+"safety_ru": "Не округляй спину; держись за опору, если баланс уходит.",
+"safety_en": "Don’t round the back; hold support if balance slips.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d8_wo_03_band_pull_apart_wide",
+"name_ru": "Разведение резинки широким хватом",
+"name_en": "Wide-Grip Band Pull-Aparts",
+"reps": 14,
+"sets": 2,
+"rest_sec": 15,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["upper_back"],
+"muscles_secondary": ["shoulders"],
+"intensity": 3,
+"voice_tip_ru": "Лопатки вниз-назад, руки расходятся по линии плеч.",
+"voice_tip_en": "Shoulder blades down and back; pull along shoulder height.",
+"safety_ru": "Не выгибайся и не задирай ребра.",
+"safety_en": "Avoid rib flare and low-back arch.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d8_wo_04_side_plank_star",
+"name_ru": "Боковая планка: удержание (упрощай по необходимости)",
+"name_en": "Side Plank Hold (Scale as Needed)",
+"duration_sec": 25,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "muscle_map",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["glutes", "shoulders"],
+"intensity": 4,
+"voice_tip_ru": "Дыши, держи таз высоко. Можешь поставить верхнюю ногу вперед для опоры.",
+"voice_tip_en": "Breathe, keep hips high. Stagger the top foot forward for support.",
+"safety_ru": "Плечо не проваливается; если боль — остановись и упрости.",
+"safety_en": "Shoulder stays strong; stop and scale down if there’s pain.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d8_wo_05_glute_bridge_single_leg_alt",
+"name_ru": "Мост: поочерёдный вынос ноги",
+"name_en": "Bridge: Alternating Leg Extension",
+"reps": 10,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["core", "hamstrings"],
+"intensity": 4,
+"voice_tip_ru": "Выпрямляй ногу коротко и возвращай, таз всё время ровный.",
+"voice_tip_en": "Extend briefly and return—hips stay level the whole time.",
+"safety_ru": "Если тянет поясницу — сделай меньше или вернись к обычному мосту.",
+"safety_en": "If low back feels strained, reduce range or switch to regular bridge.",
+"visual_effect": "trail"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d8_cd_01_hamstring_stretch",
+"name_ru": "Растяжка задней поверхности бедра лёжа",
+"name_en": "Supine Hamstring Stretch",
+"duration_sec": 35,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["hamstrings"],
+"muscles_secondary": ["calves"],
+"intensity": 1,
+"voice_tip_ru": "Тянись пяткой вверх, колено можно чуть согнуть.",
+"voice_tip_en": "Reach heel up; keep a slight bend in the knee if needed.",
+"safety_ru": "Не дергай ногу и не доводи до судороги — только мягкое натяжение.",
+"safety_en": "No pulling or cramping—stay at a gentle stretch.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 9,
+"title_ru": "Ступень 9: Пик — чистая сила",
+"title_en": "Step 9: Peak — Clean Strength",
+"focus_ru": "Собранная сила всего тела: чуть выше интенсивность, без хаоса",
+"focus_en": "Full-body strength with clean form: slightly higher intensity, no chaos",
+"unlock_hint_ru": "Если можешь говорить короткими фразами — интенсивность отличная. Если нет — замедлись.",
+"unlock_hint_en": "If you can speak in short phrases, the intensity is perfect. If not, slow down.",
+"warmup": [
+{
+"exercise_id": "d9_wu_01_dynamic_reach",
+"name_ru": "Динамическое вытяжение вверх",
+"name_en": "Dynamic Overhead Reach",
+"duration_sec": 35,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["shoulders"],
+"muscles_secondary": ["core", "upper_back"],
+"intensity": 2,
+"voice_tip_ru": "Вытянись вверх на вдохе, на выдохе ребра под контролем.",
+"voice_tip_en": "Reach up on inhale; control ribs on the exhale.",
+"safety_ru": "Не прогибайся в пояснице и не зажимай шею.",
+"safety_en": "Avoid low-back arching and neck tension.",
+"visual_effect": "none"
+}
+],
+"workout": [
+{
+"exercise_id": "d9_wo_01_squat_to_press_band",
+"name_ru": "Присед + жим резинки вверх",
+"name_en": "Squat to Overhead Band Press",
+"reps": 10,
+"sets": 2,
+"rest_sec": 30,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["quads"],
+"muscles_secondary": ["glutes", "shoulders", "core"],
+"intensity": 5,
+"voice_tip_ru": "Встань — выжми вверх. Ребра вниз, ягодицы активны.",
+"voice_tip_en": "Stand and press overhead. Ribs down, glutes on.",
+"safety_ru": "Если плечи ограничены — жми чуть вперед и ниже, без боли.",
+"safety_en": "If shoulders are limited, press slightly forward and lower—no pain.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d9_wo_02_reverse_lunge_knee_drive",
+"name_ru": "Выпад назад + подъём колена",
+"name_en": "Reverse Lunge to Knee Drive",
+"reps": 8,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "neon_human",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["quads", "core", "calves"],
+"intensity": 5,
+"voice_tip_ru": "Вставай мощно, но мягко. Колено вверх — корпус высокий.",
+"voice_tip_en": "Stand up strong but smooth. Knee up—tall posture.",
+"safety_ru": "Делай маленький шаг и держись за опору, если баланс неустойчив.",
+"safety_en": "Use a smaller step and support if balance is shaky.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d9_wo_03_pushup_incline_reps",
+"name_ru": "Отжимания от опоры: строгие",
+"name_en": "Strict Incline Push-Ups",
+"reps": 10,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["chest"],
+"muscles_secondary": ["triceps", "shoulders", "core"],
+"intensity": 4,
+"voice_tip_ru": "Опускайся ровно, локти под контролем, выдох на подъеме.",
+"voice_tip_en": "Lower evenly, control elbows, exhale as you push up.",
+"safety_ru": "Не проваливай поясницу; если нужно — выше опора.",
+"safety_en": "Don’t sag in the low back; increase incline if needed.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d9_wo_04_band_row_power",
+"name_ru": "Тяга резинки: силовой акцент",
+"name_en": "Band Row: Power Emphasis",
+"duration_sec": 40,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "front",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["biceps", "upper_back"],
+"intensity": 4,
+"voice_tip_ru": "Тяни уверенно, возвращай медленно. Лопатки — в карманы.",
+"voice_tip_en": "Pull strong, return slow. Blades to back pockets.",
+"safety_ru": "Не раскачивай корпус; стопы устойчиво в полу.",
+"safety_en": "No torso swinging; feet stay grounded.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d9_wo_05_plank_walkout_wall",
+"name_ru": "Шаги руками по стене (антипрогиб)",
+"name_en": "Wall Walkouts (Anti-Arch)",
+"reps": 6,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "neon_human",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "chest"],
+"intensity": 4,
+"voice_tip_ru": "Шагай руками выше, но держи ребра и таз под контролем.",
+"voice_tip_en": "Walk hands higher while keeping ribs and pelvis controlled.",
+"safety_ru": "Без боли в плечах; если трудно — шагай ниже и медленнее.",
+"safety_en": "No shoulder pain—go lower and slower if needed.",
+"visual_effect": "trail"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d9_cd_01_spinal_twist",
+"name_ru": "Скрутка лёжа",
+"name_en": "Supine Spinal Twist",
+"duration_sec": 40,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "angle",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["back"],
+"muscles_secondary": ["glutes", "core"],
+"intensity": 1,
+"voice_tip_ru": "Плечи тяжелые, дыхание медленное, поворот мягкий.",
+"voice_tip_en": "Let shoulders feel heavy, breathe slow, keep the twist gentle.",
+"safety_ru": "Не дави коленями вниз — просто отпусти.",
+"safety_en": "Don’t force knees down—just relax.",
+"visual_effect": "none"
+}
+]
+},
+{
+"day_index": 10,
+"title_ru": "Ступень 10: Закрепление неона",
+"title_en": "Step 10: Lock In the Neon",
+"focus_ru": "Сборка всех навыков: плавный комплекс, контроль + мобильность",
+"focus_en": "Putting it all together: smooth flow, control + mobility",
+"unlock_hint_ru": "Сделай каждое движение «красивым»: ровная линия, спокойное дыхание, уверенный темп.",
+"unlock_hint_en": "Make every rep look clean: steady breathing, strong lines, confident pace.",
+"warmup": [
+{
+"exercise_id": "d10_wu_01_flow_cat_to_down",
+"name_ru": "Поток: кошка → мини-собака мордой вниз",
+"name_en": "Flow: Cat → Mini Downward Dog",
+"duration_sec": 45,
+"sets": 1,
+"rest_sec": 10,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["hamstrings", "shoulders"],
+"intensity": 2,
+"voice_tip_ru": "Перекатывайся мягко, дыши, не форсируй растяжку.",
+"voice_tip_en": "Move smoothly, breathe, don’t force the stretch.",
+"safety_ru": "Если тянет заднюю поверхность — согни колени.",
+"safety_en": "If hamstrings pull too much, bend knees.",
+"visual_effect": "none"
+}
+],
+"workout": [
+{
+"exercise_id": "d10_wo_01_combo_squat_row",
+"name_ru": "Комбо: присед + тяга резинки",
+"name_en": "Combo: Squat + Band Row",
+"duration_sec": 45,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "neon_human",
+"camera": "angle",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["quads"],
+"muscles_secondary": ["back", "glutes", "core"],
+"intensity": 4,
+"voice_tip_ru": "Присед — встань — тяни. Дыхание ведёт ритм.",
+"voice_tip_en": "Squat—stand—row. Let breathing set the rhythm.",
+"safety_ru": "Спина нейтральна; если сложно — замедли и сократи амплитуду.",
+"safety_en": "Neutral spine; slow down and shorten range if needed.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d10_wo_02_combo_lunge_press",
+"name_ru": "Комбо: выпад назад + жим резинки вперёд",
+"name_en": "Combo: Reverse Lunge + Band Press",
+"reps": 8,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "muscle_map",
+"camera": "angle",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "energetic"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["quads", "chest", "triceps", "core"],
+"intensity": 4,
+"voice_tip_ru": "Выпад — стойка — выжимай. Кор держит корпус вертикально.",
+"voice_tip_en": "Lunge—stand—press. Core keeps you tall.",
+"safety_ru": "Не проворачивай колено; стойка стабильная и контролируемая.",
+"safety_en": "No knee twisting; stay stable and controlled.",
+"visual_effect": "glow"
+},
+{
+"exercise_id": "d10_wo_03_pallof_hold",
+"name_ru": "Пэллоф: удержание на прямых руках",
+"name_en": "Pallof Hold (Arms Straight)",
+"duration_sec": 30,
+"sets": 2,
+"rest_sec": 25,
+"animation": {
+"model_type": "neon_human",
+"camera": "front",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "glutes"],
+"intensity": 4,
+"voice_tip_ru": "Замри, будто тебя пытаются повернуть — а ты остаёшься ровно.",
+"voice_tip_en": "Hold steady like something is trying to twist you—but you stay square.",
+"safety_ru": "Дыши плавно, не задерживай воздух.",
+"safety_en": "Breathe smoothly—no breath holding.",
+"visual_effect": "pulse"
+},
+{
+"exercise_id": "d10_wo_04_side_plank_switch",
+"name_ru": "Боковая планка: переключение сторон",
+"name_en": "Side Plank: Switch Sides",
+"duration_sec": 40,
+"sets": 1,
+"rest_sec": 20,
+"animation": {
+"model_type": "muscle_map",
+"camera": "side",
+"loop": true,
+"highlight_muscles": true,
+"motion_style": "slow_control"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "glutes"],
+"intensity": 4,
+"voice_tip_ru": "20 секунд на сторону: таз высоко, дыхание ровное.",
+"voice_tip_en": "20 seconds per side: hips high, steady breathing.",
+"safety_ru": "Можно поставить верхнюю ногу вперед для устойчивости.",
+"safety_en": "Stagger the top foot forward for more stability.",
+"visual_effect": "trail"
+},
+{
+"exercise_id": "d10_wo_05_glute_bridge_finish",
+"name_ru": "Финиш: мост с паузой",
+"name_en": "Finisher: Paused Glute Bridge",
+"reps": 12,
+"sets": 2,
+"rest_sec": 20,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "side",
+"loop": false,
+"highlight_muscles": true,
+"motion_style": "smooth"
+},
+"muscles_primary": ["glutes"],
+"muscles_secondary": ["hamstrings", "core"],
+"intensity": 4,
+"voice_tip_ru": "Пауза вверху на 1 секунду — почувствуй силу ягодиц.",
+"voice_tip_en": "Pause 1 second at the top—feel the glutes working.",
+"safety_ru": "Ребра собраны; не перегибай поясницу.",
+"safety_en": "Keep ribs stacked; don’t over-arch the low back.",
+"visual_effect": "glow"
+}
+],
+"cooldown": [
+{
+"exercise_id": "d10_cd_01_90_90_breath",
+"name_ru": "Дыхание 90/90 у стены",
+"name_en": "90/90 Wall Breathing",
+"duration_sec": 50,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "neon_human",
+"camera": "side",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": [],
+"intensity": 1,
+"voice_tip_ru": "Стопы на стене, выдох длиннее вдоха, ребра мягко опускаются.",
+"voice_tip_en": "Feet on the wall, exhale longer than inhale, ribs gently settle.",
+"safety_ru": "Если пояснице неудобно — отодвинься от стены или согни колени меньше.",
+"safety_en": "If low back is uncomfortable, move farther from the wall or reduce knee bend.",
+"visual_effect": "none"
+},
+{
+"exercise_id": "d10_cd_02_full_body_reach",
+"name_ru": "Вытяжение всего тела лёжа",
+"name_en": "Full-Body Supine Reach",
+"duration_sec": 35,
+"sets": 1,
+"rest_sec": 0,
+"animation": {
+"model_type": "human_silhouette",
+"camera": "front",
+"loop": true,
+"highlight_muscles": false,
+"motion_style": "smooth"
+},
+"muscles_primary": ["core"],
+"muscles_secondary": ["shoulders", "hip_flexors"],
+"intensity": 1,
+"voice_tip_ru": "Потянись руками и пятками в разные стороны, затем полностью расслабься.",
+"voice_tip_en": "Reach hands and heels away from each other, then fully relax.",
+"safety_ru": "Без судорог и резких тяг — вытяжение мягкое.",
+"safety_en": "No cramping or hard pulling—keep it gentle.",
+"visual_effect": "none"
+}
+]
+}
+]
+}
